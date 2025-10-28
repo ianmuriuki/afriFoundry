@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-weight: 400;
+    color: #0A2540;
+    background: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', system-ui, sans-serif;
+    color: rgba(10, 37, 64, 0.95);
+    font-weight: 500;
+  }
+}
+
+@layer utilities {
+  .clip-wave-bottom {
+    clip-path: ellipse(100% 100% at 50% 0%);
+  }
+
+  .clip-wave-top {
+    clip-path: ellipse(100% 100% at 50% 100%);
+  }
+}
