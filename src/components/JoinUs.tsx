@@ -79,7 +79,7 @@ export default function JoinUs() {
                 <h3 className="text-xl font-medium mb-4 text-secondary">Connect With Us</h3>
                 <div className="flex gap-7">
                   <a
-                    href="https://wa.me/message"
+                    href="https://www.whatsapp.com/channel/0029VbB1Yu07T8beQCLSJZ0I"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="p-4 bg-gradient-to-br from-neutral to-white rounded-full shadow-soft hover:shadow-warm transition-all duration-300 hover:-translate-y-1 group"
@@ -95,7 +95,7 @@ export default function JoinUs() {
                     <Twitter className="text-primary group-hover:scale-110 transition-transform" size={28} />
                   </a>
                   <a
-                    href="https://linkedin.com/company/afrifoundry"
+                    href="https://www.linkedin.com/company/afrifoundry/posts/?feedView=all"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="p-4 bg-gradient-to-br from-neutral to-white rounded-full shadow-soft hover:shadow-warm transition-all duration-300 hover:-translate-y-1 group"

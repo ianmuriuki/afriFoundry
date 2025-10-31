@@ -101,7 +101,7 @@ export default function Footer() {
             <h4 className="font-semibold text-secondary mb-4">Stay Connected</h4>
             <div className="flex gap-3 mb-6">
               <a
-                href="https://wa.me/message"
+                href="https://www.whatsapp.com/channel/0029VbB1Yu07T8beQCLSJZ0I"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 bg-neutral rounded-full hover:bg-primary hover:text-white transition-all duration-300 hover:-translate-y-1"
@@ -119,7 +119,7 @@ export default function Footer() {
                 <Twitter size={20} />
               </a>
               <a
-                href="https://linkedin.com/company/afrifoundry"
+                href="https://www.linkedin.com/company/afrifoundry/posts/?feedView=all"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 bg-neutral rounded-full hover:bg-primary hover:text-white transition-all duration-300 hover:-translate-y-1"
@@ -128,7 +128,7 @@ export default function Footer() {
                 <Linkedin size={20} />
               </a>
               <a
-                href="mailto:hello@afrifoundry.org"
+                href="mailto:afrifoundry@gmail.com"
                 className="p-3 bg-neutral rounded-full hover:bg-primary hover:text-white transition-all duration-300 hover:-translate-y-1"
                 aria-label="Email"
               >

@@ -13,7 +13,7 @@ export default function Team() {
       role: 'Founder & CEO',
       bio: 'Visionary leader from Kenya, scaling African talents.',
       image: '/images/mark.jpg',
-      linkedin: 'https://linkedin.com/in/aisha-okonjo',
+      linkedin: 'https://www.linkedin.com/in/markgakuya?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app',
     },
 
     {
@@ -21,7 +21,7 @@ export default function Team() {
       role: 'Chief Operating Officer',
       bio: 'Builds validation system, manages cohort & partner operations.',
       image: '/images/karani.jpg',
-      linkedin: 'https://linkedin.com/in/jamal-ndiaye',
+      linkedin: 'https://www.linkedin.com/in/karani-njoroge-d/',
     },
 
     {
@@ -29,7 +29,7 @@ export default function Team() {
       role: 'Chief Technical Officer',
       bio: 'Heads Techinical architecture, AI Copilot & platform backend.',
       image: '/images/fred.jpg',
-      linkedin: 'https://linkedin.com/in/elena-mwangi',
+      linkedin: 'https://www.linkedin.com/in/fredrick-ondara-617570339/c',
     },
     
     // TODO ....WANNA ADD MORE MEMBERS TO THE COMPANYS WEBSITE, HERE IS THE PLACE
